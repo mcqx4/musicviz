@@ -1,0 +1,11 @@
+services:
+  musicviz:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./output:/app/output
+      - ./assets:/app/assets
+    environment:
+      - MUSICVIZ_MAX_CONCURRENT_TASKS=3
+    restart: unless-stopped

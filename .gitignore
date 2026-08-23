@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+output/
+demo/output/
+demo/tracks/
+*.egg-info/
+dist/
+build/
+.env
